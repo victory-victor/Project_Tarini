@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Canopee;
+  src: url('./assets/fonts/Canopee_Regular.otf');
+}
+@font-face {
+  font-family: Delight;
+  src: url('./assets/fonts/delight-regular.otf');
+}
+@font-face {
+  font-family: font;
+  src: url('./assets/fonts/SuisseIntl-Regular.woff2');
+}
+@font-face {
+  font-family: Poppins;
+  src: url('./assets//fonts/Poppins-Light.ttf');
+}
+/* @font-face {
+  font-family: Helvetica;
+  src: url('./assets/fonts/');
+} */
+
+body{
+  background-color: #fff;
+  font-family: Poppins;
+  overflow-x: hidden;
+}
+img{
+  user-select: none;
+}
+*::selection{
+  background-color: #fbff00;
+  color: black;
+}
+.gradient-text-image {
+  background-image: url('https://64.media.tumblr.com/2d3e14261b22ef7ac2147e285d269bcb/9f2342f64fd34618-49/s480x480/f9c5d9c53f759498df6f3bb8fd5c59e230894dc4.gif');
+  background-size: cover;
+  background-position: center;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@keyframes fadeScaleRotate {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotate(-3deg) translateY(20px);
+  }
+  30% {
+    opacity: 0;
+    transform: scale(0) rotate(-3deg) translateY(20px);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.05) rotate(2deg) translateY(-5px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg) translateY(0);
+  }
+}
+
+.fadeScaleRotate {
+  animation: fadeScaleRotate 1s ease forwards;
+  filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+}
+#home-hero1:hover, #home-bottom:hover, #home-about:hover {
+  cursor: none;
+}
+
+
+
